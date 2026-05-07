@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: #f0f2f5;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.admin-content,
+.tenant-content,
+.agent-content {
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-content h2,
+  .tenant-content h2,
+  .agent-content h2 {
+    font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 12px !important;
+  }
+
+  .admin-content .ant-row > .ant-col,
+  .tenant-content .ant-row > .ant-col,
+  .agent-content .ant-row > .ant-col {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .admin-content .ant-space,
+  .tenant-content .ant-space,
+  .agent-content .ant-space {
+    flex-wrap: wrap;
+  }
+
+  .admin-content .ant-table-wrapper,
+  .tenant-content .ant-table-wrapper,
+  .agent-content .ant-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .admin-content .ant-table,
+  .tenant-content .ant-table,
+  .agent-content .ant-table {
+    min-width: 680px;
+  }
+
+  .admin-content .ant-btn,
+  .tenant-content .ant-btn,
+  .agent-content .ant-btn {
+    white-space: nowrap;
+  }
+
+  .admin-content .ant-picker,
+  .tenant-content .ant-picker,
+  .agent-content .ant-picker,
+  .admin-content .ant-select,
+  .tenant-content .ant-select,
+  .agent-content .ant-select,
+  .admin-content .ant-input,
+  .tenant-content .ant-input,
+  .agent-content .ant-input {
+    max-width: 100%;
+  }
+
+  .ant-modal {
+    max-width: calc(100vw - 24px);
+    margin: 0 auto;
+  }
+}
